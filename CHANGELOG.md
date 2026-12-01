@@ -4,6 +4,11 @@ Semua perubahan penting pada project ini dicatat di sini. Format mengikuti [Keep
 
 ## [Belum dirilis]
 
+### Ditambahkan (1 Desember 2026, sore)
+- Ikon situs di `assets/icons/`: favicon (SVG dan PNG 32 px), ikon layar utama iPhone (`apple-touch-icon.png`), ikon Android 192 dan 512 px. Desainnya logo bintang kuning yang sama dengan logo di header.
+- `manifest.webmanifest` agar situs bisa ditambahkan ke layar utama HP dengan nama "Proyek AP17" dan ikon sendiri.
+- Gambar pratinjau tautan (`og-image.jpg`, 1200 x 630 px) dan tag Open Graph di semua halaman, sehingga tautan yang dibagikan di WhatsApp atau media sosial menampilkan gambar.
+
 ### Diubah (1 Desember 2026)
 - Batas pengumpulan dipisah per kelas: Kelas Pagi Kamis, 3 Desember 2026 dan Kelas Malam Rabu, 2 Desember 2026, keduanya pukul 23.59 WIB. Setiap kelas punya kartu hitung mundur sendiri (Pagi kuning dengan ikon matahari, Malam ungu dengan ikon bulan) di gerbang, Beranda, Instruksi, dan Kelompok.
 - Halaman Kelompok: tab kelas menyebut batas waktunya, kartu kelas lain diredupkan, dan setiap kelompok punya tombol "Salin tautan folder".
