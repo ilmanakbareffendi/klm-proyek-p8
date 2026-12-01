@@ -8,7 +8,8 @@ Acuan: Standar Pengembangan Web CEDC UNPRI v1.0.
 ## Struktur saat ini
 - `index.html`: beranda.
 - `instruksi/`, `kelompok/`, `tema-a/` sampai `tema-e/`: satu folder per halaman.
-- `assets/app.js` dan `assets/app.css`: kode bersama, saat ini dalam bentuk ringkas (minified). Versi yang mudah dibaca belum ada di repo.
+- `assets/js/app.js` dan `assets/css/app.css`: sumber kode bersama yang mudah dibaca. Ubah file ini, bukan hasil ringkasnya.
+- `assets/app.js` dan `assets/app.css`: hasil ringkas yang dimuat halaman. Rakit ulang dengan `./build.sh` setelah mengubah sumber, lalu naikkan angka `?v=` di semua halaman.
 - `assets/fonts/`, `assets/ic/`, `assets/logo/`: aset.
 - `pdf/`, `qr/`, `video/`: bahan tema.
 
@@ -28,7 +29,8 @@ tests/  docs/
 ```
 
 ## Catatan khusus
-- Sebelum mengubah `assets/app.js`, simpan versi yang mudah dibaca di `assets/js/` dan jadikan itu sumber utama.
+- Jangan menyunting `assets/app.js` atau `assets/app.css` langsung; sunting sumbernya lalu jalankan `./build.sh`.
+- Batas pengumpulan per kelas ada di atribut `data-deadline` kartu `.dlc` (Pagi dan Malam). Jangan memberi animasi `transform` pada angka hitung mundur atau elemen di belakang teks: itu membuat teks berpindah lapisan dan tampak bergetar.
 - Logo CEDC tidak boleh diubah warna atau bentuknya.
 
 ## Aturan wajib
