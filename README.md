@@ -14,7 +14,7 @@ Materi tema bersumber dari CV Handbook UNPRI, Pusat Pengembangan Karir dan Kewir
 ## Struktur
 - `index.html`: beranda.
 - `instruksi/`, `kelompok/`, `tema-a/` sampai `tema-e/`: satu folder per halaman.
-- `assets/`: kode, gaya, huruf, ikon, dan logo bersama.
+- `assets/`: kode, gaya, huruf, ikon, dan logo bersama. Sumber kode yang mudah dibaca ada di `assets/js/` dan `assets/css/`; hasil ringkasnya dirakit dengan `./build.sh`.
 - `pdf/`, `qr/`, `video/`: bahan tema.
 - `CLAUDE.md`: aturan kerja untuk alat AI dan programmer.
 - `CHANGELOG.md`: catatan perubahan.
